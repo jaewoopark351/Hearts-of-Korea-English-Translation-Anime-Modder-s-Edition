@@ -54,6 +54,12 @@ The country-selection history panel now has a larger text area and a scrollbar. 
 - Preserve localisation keys and technical expressions, including variables, substitutions, colour codes, icons and escaped line breaks.
 - Check existing English against the current Korean text before reusing it. The source mod's `english` directory contains substantial Korean text and is not a complete English translation.
 
+## Update of 5 December 2026
+
+Added nine British English strings for **Asia's Arsenal of Democracy**: its domestic event, world news, options and factory-placement tooltips. The standard Korean source and translation now each contain **52 localisation files and 3,179 keys**. The text preserves the six initial military factories, four additional factories on selecting the option, events after placement, and retained grants when territory or building space is unavailable. Existing translations are unchanged.
+
+Korean comparison, independent semantic review and full coverage, encoding, syntax and protected-token checks passed. Standard-game checks confirmed the focus tooltip and, with a temporary startup trigger, the domestic event and option tooltip. The world news loads in English, but its final line still partly overlaps the confirmation button at 1280×720, UI scale 1.0. This display issue remains unresolved. The [5 December update record](docs/2026-12-05-source-update.md) separates static checks from game observations and records the exact source revisions. RT56 already includes English for the same nine additions; continue using its built-in English with this standard translation disabled. City/unit placement, source refactoring and starting submarines are supplied by the base mods and require no copied gameplay files in this translation.
+
 ## Update of 20 November 2026
 
 The standard Korean source and this translation now contain **51 localisation files and 3,170 keys**. Added 20 strings for repeatable support for Chinese and Japanese democrats, the Korean Secret Intelligence Service and the Free Republic of Shandong. Updated six existing focus descriptions and tooltips to match the current Korean, including support-based Japanese civil-war shares and Shandong's founding territory, military defections and Korean dominion status.
