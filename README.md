@@ -54,7 +54,12 @@ The country-selection history panel now has a larger text area and a scrollbar. 
 - Preserve localisation keys and technical expressions, including variables, substitutions, colour codes, icons and escaped line breaks.
 - Check existing English against the current Korean text before reusing it. The source mod's `english` directory contains substantial Korean text and is not a complete English translation.
 
+## Update of 6 December 2026
+
+The [6 December source review](docs/2026-12-06-source-update.md) covers **78 revised values in two files**: 36 communist/fascist focus titles and 42 non-aligned/royal focus descriptions. These translations were already present when this review began; source and independent meaning checks confirmed them, with one correction from ‘the Yamato people’ to ‘Yamato’ to follow the revised national reference. The standard translation remains **54 files and 3,211 keys**. The same 78 values now match RT56's built-in English, including the review correction; variant-specific conditions and state references are retained. The new wording has been checked statically; this review did not run the game.
+
 ## Update of 5 December 2026
+
 
 The latest source recheck confirms **54 English localisation files and 3,211 keys**, matching the current standard Korean source. All **32 new keys and 261 revised values** from the ideological and MMA updates are already reflected in the working translation and were preserved. Full static localisation checks passed, and independent meaning reviews found no further required corrections. RT56 includes English for the same changes; use its built-in English with this standard submod disabled. This recheck did not run the game or repeat the earlier display tests. See the [latest source recheck](docs/2026-12-05-source-recheck.md).
 
