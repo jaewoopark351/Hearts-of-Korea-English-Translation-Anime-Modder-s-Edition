@@ -54,6 +54,12 @@ The country-selection history panel now has a larger text area and a scrollbar. 
 - Preserve localisation keys and technical expressions, including variables, substitutions, colour codes, icons and escaped line breaks.
 - Check existing English against the current Korean text before reusing it. The source mod's `english` directory contains substantial Korean text and is not a complete English translation.
 
+## Update of 9 December 2026
+
+Added the new German submarine procurement paragraph to **The State of the Navy**. It preserves the decade of large purchases and technical cooperation, recent refits and equipment standardisation, and continuing maintenance, crew training and German-made parts costs. The source gives no fixed submarine count in this narrative. The original five paragraphs are unchanged; the translation remains **54 files and 3,211 keys**.
+
+Korean comparison, independent meaning review and full static localisation checks passed. RT56 now includes the same paragraph in its own Korean and English; continue using its built-in English with this standard translation disabled. The base mods supply the starting-submarine reinforcement update. This review did not run the game, so the longer event's display and clipping remain unverified. See the [9 December update record](docs/2026-12-09-source-update.md).
+
 ## Update of 6 December 2026
 
 The [6 December source review](docs/2026-12-06-source-update.md) covers **78 revised values in two files**: 36 communist/fascist focus titles and 42 non-aligned/royal focus descriptions. These translations were already present when this review began; source and independent meaning checks confirmed them, with one correction from ‘the Yamato people’ to ‘Yamato’ to follow the revised national reference. The standard translation remains **54 files and 3,211 keys**. The same 78 values now match RT56's built-in English, including the review correction; variant-specific conditions and state references are retained. The new wording has been checked statically; this review did not run the game.
